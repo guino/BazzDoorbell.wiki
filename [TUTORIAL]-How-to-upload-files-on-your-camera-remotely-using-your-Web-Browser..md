@@ -5,3 +5,6 @@ http://admin:056565099@IP/devices/reboot
 
 **NOTE**
 Upload will replace existing files, so be careful with it.
+
+YOURUSERNAME +YOURPASSWORD = Credentials you have set in httpd.conf after the flash.
+See https://github.com/guino/BazzDoorbell/issues/2#issue-757550949
