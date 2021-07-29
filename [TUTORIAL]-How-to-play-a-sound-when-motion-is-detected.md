@@ -48,3 +48,11 @@ main
 5. Edit your custom.sh and include `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh &` after `kill $PPSID`
 
 6. Reboot camera and have fun!
+
+
+
+***
+Sources:
+
+/issues/23
+/issues/10#issuecomment-887617960
