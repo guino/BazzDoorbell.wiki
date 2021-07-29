@@ -1,5 +1,5 @@
 Simply visit http://YOURUSERNAME:YOURPASSWORD@ip:8080/upload.html and upload the files you want.
-_[YOURUSERNAME + YOURPASSWORD = Credentials you have set in httpd.conf after the hack]_
+[YOURUSERNAME + YOURPASSWORD = Credentials you have set in httpd.conf after the hack]
 
 
 
