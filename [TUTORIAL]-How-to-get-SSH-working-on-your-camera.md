@@ -14,6 +14,6 @@ You should create the key file [line 3] once instead of generating the key every
 If you want SSH to work at reboot/startup of the camera, you should add the above commands [apart from line 3] to custom.sh
 
 
-NOTE
+**NOTE**
 Running SSH on certain camera's might result in unexpected behavior.
 The above is tested on an 8S.
