@@ -52,7 +52,7 @@ main
 
 
 ***
-Sources:
+Sources
 
-/issues/23
-/issues/10#issuecomment-887617960
+https://github.com/guino/BazzDoorbell/issues/23
+https://github.com/guino/BazzDoorbell/issues/10#issuecomment-887617960
