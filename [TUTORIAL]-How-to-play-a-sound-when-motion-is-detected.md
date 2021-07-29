@@ -1,4 +1,5 @@
 1. Upload the sound you want to the root folder of your camera.
+
 [Make sure it's using the proper format: PCMs16 LE, mono, 8000Hz, 16 bits per sample]
 
 2. Download the correct ppsapp file from: https://github.com/guino/ppsapp-rtsp/issues/1 and upload the file to the root folder of your camera.
