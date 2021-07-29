@@ -10,8 +10,7 @@ ln -s /mnt/mmc01/dropbearmulti /bin/scp
 3. Connect to your camera using IP + Port 22 and have fun.
 
 
-You should create the key file [line 3] once instead of generating the key every boot (which would take time/memory/cpu).
-If you want SSH to work at reboot/startup of the camera, you should add the above commands [apart from line 3] to custom.sh
+If you want SSH to work at reboot/startup of the camera, you should add the above commands [apart from line 3 to save cpu/time/memory] to custom.sh
 
 
 **NOTE**
