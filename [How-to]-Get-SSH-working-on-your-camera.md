@@ -19,5 +19,7 @@ Running SSH on certain camera's might result in unexpected behavior due to memor
 
 The above is tested on an 8S.
 
--------------
-Credits: https://github.com/guino/BazzDoorbell/issues/39#issuecomment-880823558
+
+***
+Source
+* https://github.com/guino/BazzDoorbell/issues/39#issuecomment-880823558
