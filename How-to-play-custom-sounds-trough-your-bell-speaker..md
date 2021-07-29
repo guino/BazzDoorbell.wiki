@@ -1,4 +1,4 @@
-Download/save the play.cgi to your SD Card and adjust the request address for your firmware which is published here.
+Download/save the [play.cgi](https://github.com/guino/BazzDoorbell/blob/master/mmc/cgi-bin/play.cgi) to your SD Card and adjust the request address for your firmware which is published [here](https://github.com/guino/ppsapp-rtsp/issues/1#issuecomment-740937085).
 
 You can play wav files from telnet/internal script by using:
 
