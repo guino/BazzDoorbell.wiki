@@ -3,7 +3,7 @@
 
 2. Download the correct ppsapp file from: https://github.com/guino/ppsapp-rtsp/issues/1 and upload the file to the root folder of your camera.
 
-3. Create a file called log_parser.sh and add the following.
+3. Create a file called log_parser.sh [in root directory] and add the following.
 
 ```
 #!/bin/sh
