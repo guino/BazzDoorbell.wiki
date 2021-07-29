@@ -10,4 +10,5 @@ Upload will replace existing files, so be careful with it.
 
 
 YOURUSERNAME + YOURPASSWORD = Credentials you have set in httpd.conf after the hack
+
 See: https://github.com/guino/BazzDoorbell/issues/2
