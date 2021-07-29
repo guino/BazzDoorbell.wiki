@@ -1,0 +1,7 @@
+Simply visit http://ip:8080/upload.html and upload the files you want.
+
+Make sure to reboot for your changes to take effect by visiting the following link:
+http://admin:056565099@IP/devices/reboot
+
+**NOTE**
+Upload will replace existing files, so be careful with it.
