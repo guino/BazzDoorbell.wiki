@@ -18,3 +18,5 @@ If you want SSH to work at reboot/startup of the camera, you should add the abov
 
 Running SSH on certain camera's might result in unexpected behavior.
 The above is tested on an 8S.
+
+Credits: https://github.com/guino/BazzDoorbell/issues/39#issuecomment-880823558
