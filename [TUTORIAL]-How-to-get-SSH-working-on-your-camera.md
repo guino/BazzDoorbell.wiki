@@ -15,5 +15,6 @@ If you want SSH to work at reboot/startup of the camera, you should add the abov
 
 
 **NOTE**
+
 Running SSH on certain camera's might result in unexpected behavior.
 The above is tested on an 8S.
