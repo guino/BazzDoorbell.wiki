@@ -1,4 +1,4 @@
-Download/save the play.cgi to your SD Card and adjust the request address for your firmware which I published here.
+Download/save the play.cgi to your SD Card and adjust the request address for your firmware which is published here.
 
 You can play wav files from telnet/internal script by using:
 
@@ -7,7 +7,8 @@ You can play wav files from telnet/internal script by using:
 OR by URL (assuming you have httpd installed/configured) on the format:
 http://user:pass@ip/cgi-bin/play.cgi?/home/sound/dingdong.wav
 
-I highly recommend you check and use the exact .wav file format (bitrate, channels etc) of the existing files as I have no idea if different formats would work or cause any problem (I only tried the existing ones).
+[Make sure it's using the proper format: PCMs16 LE, mono, 8000Hz, 16 bits per sample]
+
 
 WARNING: A path+filename longer than 127 characters can potentially crash your ppsapp, so keep that in mind and/or adjust play.cgi to check the length of the patn+filename if you have any concerns.
 
