@@ -1,5 +1,5 @@
-NOTE: Camera needs to be flashed before doing this obviously.
-------------
+**NOTE: Camera needs to be flashed before doing this obviously.**
+
 **Requirements**
 - ppsFactoryTool.txt (see below)
 - SD Card
