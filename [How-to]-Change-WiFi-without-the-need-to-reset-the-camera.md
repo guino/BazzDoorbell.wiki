@@ -3,5 +3,5 @@
 3. Transfer the file to your camera by either using SSH or manually copying the file to the SD-card.
 4. Reboot the camera and thats it!
 
---
+------------
 Source: https://github.com/guino/BazzDoorbell/issues/43#issuecomment-888338453
