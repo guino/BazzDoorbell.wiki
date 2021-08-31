@@ -1,4 +1,4 @@
-NOTE: Camera needs to be flashed before doing this.
+NOTE: Camera needs to be flashed before doing this. [Which should be obvious haha]
 --------------------
 **Requirements**
 - ppsFactoryTool.txt
