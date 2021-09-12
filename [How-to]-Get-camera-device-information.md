@@ -5,7 +5,7 @@ http://admin:056565099@IP/URL   (i.e. http://admin:056565099@192.168.0.123/devic
 NOTE1: The admin:056565099 is the user:password to login into the camera/device -- depending on the web browser used you may get a user and password prompt in which case you should enter user: admin, password: 056565099
 
 NOTE2: Some versions of firmware require using ppsFactoryTool.txt to enable the URLs. Some versions firmware have the URLs on port 8090. If the URLs are not working with the format above, try creating ppsFactoryTool.txt (see 
-https://github.com/guino/BazzDoorbell/issues/2 for how) and then try port 8090 (i.e. http://admin:056565099@192.168.0.123:8090/devices/deviceinfo )
+https://github.com/guino/BazzDoorbell/wiki/%5BHow-to%5D-Change-WiFi-without-the-need-to-reset-and-reflash-the-camera for how) and then try port 8090 (i.e. http://admin:056565099@192.168.0.123:8090/devices/deviceinfo )
 
 There's a nice list of useful URLs on the issue below:
 
