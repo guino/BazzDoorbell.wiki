@@ -8,9 +8,17 @@ To integrate motion detection events and/or door push events with your camera/do
 
 -(Home Assistant) In log_parser.sh you need to adjust the IP address for home assistant and any parameters as required (the two lines that start with `/mnt/mmc01/mosquitto_pub`)
 
--(HomeBridge, Domoticz, others) In log_parser.sh you need to replace the two lines that start with `/mnt/mmc01/mosquitto_pub` with commands that notify HomeBridge/Domoticz or your custom server of the motion detection and/or doorbell push notification. As an example you could notify HomeBridge with commands such as: `/mnt/mmc01/busybox wget -O- http://10.10.10.87:8080/motion?Doorbell` and `/mnt/mmc01/busybox wget -O- http://10.10.10.87:8080/motion?Doorbell` -- you obviously need to adjust the IP:PORT and the device name for HomeBridge OR adjust the whole URL for Domoticz and/or custom server accordingly so it reports the events to them. You should google how to create the device in homebridge and creat a http server to receive the notifications.
+-(HomeBridge, Domoticz, others) In log_parser.sh you need to replace the two lines that start with `/mnt/mmc01/mosquitto_pub` with commands that notify HomeBridge/Domoticz or your custom server of the motion detection and/or doorbell push notification. As an example you could notify HomeBridge with commands such as: 
+```
+/mnt/mmc01/busybox wget -O- http://10.10.10.87:8080/motion?Doorbell
+```
+and 
+```
+/mnt/mmc01/busybox wget -O- http://10.10.10.87:8080/motion?Doorbell
+``` 
+You obviously need to adjust the IP:PORT and the device name for HomeBridge OR adjust the whole URL for Domoticz and/or custom server accordingly so it reports the events to them. You should google how to create the device in homebridge and creat a http server to receive the notifications.
 
-Troubleshooting -- if something is not working you can adjust the command in custom.sh to this: `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh /mnt/mmc01/logparser.log &` -- this will create a logparser.log file in the root of the SD card with the debug log from ppsapp -- you should look for lines containing `--motion detection alarm --` or `##doorbell_push 3` which are used to trigger motion events and door bell push events. **DO NOT** leave the log enable 100% of the time or your SD card will fill up and you'll have to copy the files back and reconfigure them.
+Troubleshooting -- if something is not working you can adjust the command in custom.sh to this: `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh /mnt/mmc01/logparser.log &` -- this will create a logparser.log file in the root of the SD card with the debug log from ppsapp -- you should look for lines containing `--motion detection alarm --` or `##doorbell_push 3` which are used to trigger motion events and door bell push events. **DO NOT** leave the log enabled 100% of the time or your SD card will fill up and you'll have to copy the files back and reconfigure them.
 
 **ALWAYS!!!** make a backup of your SD card files as ppsapp may erase the SD card when it fills up.
 
