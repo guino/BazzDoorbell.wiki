@@ -45,7 +45,7 @@ main
 
 4. Replace `/mnt/mmc01/busybox wget -O- http://10.10.10.87:8080/motion?Doorbell` with `/mnt/mmc01/cgi-bin/play.cgi /mnt/mmc01/yoursound.wav`
 
-5. Edit your custom.sh and include `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh &` after `kill $PPSID`
+5. Edit your custom.sh and include `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh &` (replacing `/mnt/mmc01/ppsapp &`) after `kill $PPSID`
 
 6. Reboot camera and have fun!
 
