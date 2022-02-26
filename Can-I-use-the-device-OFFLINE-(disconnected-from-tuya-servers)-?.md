@@ -1,11 +1,32 @@
 Yes, there're two ways to make the device work offline (disconnected from the tuya servers).
 
-Option 1 (Preferred):
+## Option 1 (Preferred):
 
-Just use the information in this link:
-https://github.com/guino/ppsapp-rtsp/issues/21#issuecomment-918777873
+This is also known as the **Universal** offline method because it should work on all devices without additional patching.
 
-Option 2 (extra patching):
+All you have to do is:
+1. download+unzip [this offline script](https://github.com/guino/Merkury1080P/files/8142903/offline.zip) into the root of the SD card
+2. download+unzip [this hosts file](https://github.com/guino/Merkury720/files/7672114/hosts.zip) into the root of the SD card
+3. modify your custom.sh file to add the `/mnt/mmc01/offline.sh &` line inside the main if section so it looks like this:
+```
+!/bin/sh
+if [ ! -e /tmp/customrun ]; then
+ echo custom > /tmp/customrun
+ cp /mnt/mmc01/passwd /etc/passwd
+ /mnt/mmc01/busybox telnetd
+ /mnt/mmc01/busybox httpd -c /mnt/mmc01/httpd.conf -h /mnt/mmc01 -p 8080
+ if [ -e /mnt/mmc01/ppsapp ]; then
+  PPSID=$(ps | grep -v grep | grep ppsapp | awk '{print $1}')
+  kill $PPSID
+  /mnt/mmc01/set record_enable 0
+  #/mnt/mmc01/set enable_event_record 1
+  /mnt/mmc01/ppsapp &
+ fi
+ /mnt/mmc01/offline.sh &
+fi
+```
+
+## Option 2 (extra patching):
 
 If you plan to use the device on an isolated network (no internet access at all), the only option to allow the device to boot completely (and enable RTSP/ONVIF) is by patching ppsapp to not 'wait' for a connection to the tuya server during boot. Some firmware versions have an 'offline' patch available and there are instructions on how to build an offline patch buried in https://github.com/guino/BazzDoorbell/issues/4 -- if you have a firmware without an offline patch and need to use the device on an isolated network feel free to request an offline patch for it but I would like to avoid making offline patches in general as it takes extra time for me to create them. Also keep in mind that if you'd like the date/time to be correct you will also need to create an NTP server within the isolated network (and add a command to custom.sh to start the NTP client) so that the device displays the correct date/time in the video feed.
 
