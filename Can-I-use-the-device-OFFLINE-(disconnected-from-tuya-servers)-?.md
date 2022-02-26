@@ -25,6 +25,8 @@ if [ ! -e /tmp/customrun ]; then
  /mnt/mmc01/offline.sh &
 fi
 ```
+NOTICE: This method **requires** internet access to be available. The device will boot up, use the internet connection to connect to Tuya servers momentarily (just enough to set the date/time on the device to allow it to finish booting up) then it will drop offline to disconnect from the tuya servers and finally reconnect to the wifi (so you can use it locally). The whole process should only take a few minutes and you should be able to verify that it blocked connections to the tuya servers by executing `cat /tmp/offline.log` in telnet. 
+
 
 ## Option 2 (extra patching):
 
