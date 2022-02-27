@@ -5,9 +5,9 @@ Yes, there're two ways to make the device work offline (disconnected from the tu
 This is also known as the **Universal** offline method because it should work on all devices without additional patching.
 
 All you have to do is:
-1. download+unzip [this offline script](https://github.com/guino/Merkury1080P/files/8142903/offline.zip) into the root of the SD card
-2. download+unzip [this hosts file](https://github.com/guino/Merkury720/files/7672114/hosts.zip) into the root of the SD card
-3. modify your custom.sh file to add the `/mnt/mmc01/offline.sh &` line inside the main if section so it looks like this:
+1. make sure (download+unzip) [this offline script](https://github.com/guino/Merkury1080P/files/8142903/offline.zip) is on the root of the SD card
+2. make sure (download+unzip) [this hosts file](https://github.com/guino/Merkury720/files/7672114/hosts.zip) is on the root of the SD card
+3. make sure your custom.sh file has the line `/mnt/mmc01/offline.sh &` inside the main if section without a `#` in front, so it looks like this:
 ```
 !/bin/sh
 if [ ! -e /tmp/customrun ]; then
