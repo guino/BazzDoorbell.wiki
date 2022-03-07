@@ -14,7 +14,9 @@ WARNING: A path+filename longer than 127 characters can potentially crash your p
 
 NOTICE: This is not a 'patch' so it should work regardless of your ppsapp being stock or patched for offline or anything else, so it should also work with whatever we come up for LED (if we get that working).
 
+For the technically inclined: It is likely possible to make a fifo and use nc+cgi (from busybox) to receive an audio "stream" being recorded on a computer and pushed into the fifo which has been passed as play.cgi parameter for playback. I have never tried it and I don't see anything in the tuya code that would prevent it from working (it seems to read the file passed for playback until it runs out of data, but it would probably need the right headers to work). Due to the slow wifi on these devices there would likely be a lag but it is something that someone with a lot of time in their hands could try.
 
 ***
-Source
+Sources
 * https://github.com/guino/BazzDoorbell/issues/10#issuecomment-748513226
+* https://github.com/guino/BazzDoorbell/issues/4#issuecomment-797873986
