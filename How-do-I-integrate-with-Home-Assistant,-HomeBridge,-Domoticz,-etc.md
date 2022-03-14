@@ -1,9 +1,9 @@
 To integrate motion detection events and/or door push events with your camera/doorbell you'll need the following:
 
 -Download the mqqt_log_parser.zip from this post: https://github.com/guino/BazzDoorbell/issues/4#issuecomment-740644879 -- unzip it on the root of your SD card -- if you have trouble running mosquitto_pub (i.e. armv5 device) you can try one of these versions:
-https://github.com/guino/BazzDoorbell/issues/35#issuecomment-1046337300
-or
-https://github.com/guino/BazzDoorbell/issues/59#issuecomment-1023517550
+* https://github.com/guino/BazzDoorbell/issues/35#issuecomment-1046337300
+* https://github.com/guino/BazzDoorbell/issues/59#issuecomment-1023517550
+
 (adjust parameters in log_parser.sh accordingly)
 
 -In custom.sh you have to change the line from `/mnt/mmc01/ppsapp &` (there's only one line exactly like that almost at the bottom of the file), to be this instead: `/mnt/mmc01/ppsapp 2>&1 | /mnt/mmc01/log_parser.sh /dev/null &`
