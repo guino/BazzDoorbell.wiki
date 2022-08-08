@@ -10,7 +10,7 @@ To integrate motion detection events and/or door push events with your camera/do
 
 -(Home Assistant) you'll need to configure it according to this guide: https://github.com/guino/BazzDoorbell/issues/8 (some of the steps will already be done from above)
 
--(Home Assistant) In log_parser.sh you need to adjust the IP address for home assistant and any parameters as required (the two lines that start with `/mnt/mmc01/mosquitto_pub`)
+-(Home Assistant) In log_parser.sh you need to adjust the IP address for home assistant and any parameters as required (the two lines that start with `/mnt/mmc01/mosquitto_pub`) -- a simplified mqtt_pub is also available for download.
 
 -(HomeBridge, Domoticz, others) In log_parser.sh you need to replace the two lines that start with `/mnt/mmc01/mosquitto_pub` with commands that notify HomeBridge/Domoticz or your custom server of the motion detection and/or doorbell push notification. As an example you could notify HomeBridge with commands such as: 
 ```
